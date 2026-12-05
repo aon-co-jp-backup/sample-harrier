@@ -2,6 +2,12 @@
 
 Version / 版: `v0.1.0` (2026-10-26) - https://github.com/aon-co-jp/sample-harrier/releases/tag/v0.1.0
 
+## Windows
+
+| File | Size | SHA-256 |
+|---|---|---|
+| [sample-harrier-windows-x86_64-setup.exe](https://github.com/aon-co-jp/sample-harrier/releases/download/v0.1.0/sample-harrier-windows-x86_64-setup.exe) | 2.3 MB | 9a1160ff7fd1b64a089bf2270fff66e85cb49338d23f945682ded9fdb3fc2cc6 |
+
 ## Other / その他
 
 | File | Size | SHA-256 |
